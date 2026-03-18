@@ -1,0 +1,46 @@
+
+# Node.js & Dependencies
+
+node_modules/
+functions/node_modules/
+
+
+# 빌드 결과물 (Vite)
+
+dist/
+dist-ssr/
+
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+
+# Firebase 캐시 및 로그
+
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+
+
+# 로그 파일
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# OS 및 에디터 설정
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
